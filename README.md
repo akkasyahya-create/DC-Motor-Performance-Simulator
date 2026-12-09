@@ -100,7 +100,18 @@ No external libraries are required.
 
 ## Academic Purpose
 
-This project was developed as a design experiment
-for the EEE 3003 Electromechanical Energy Conversion
-course during the 2026-2027 Fall Semester.
-s
+This project was developed as a design experiment for the EEE 3003 Electromechanical Energy Conversion course at Mugla Sitki Kocman University during the 2026-2027 Fall Semester.
+
+The main objective of this project is to improve the understanding of DC motor operating principles and electromechanical energy conversion through an interactive simulation environment.
+
+The simulator allows students to:
+
+- Understand the conversion of electrical energy into mechanical energy.
+- Investigate the relationship between motor speed and load torque.
+- Analyze the effects of armature voltage and resistance on motor performance.
+- Examine armature current, back EMF, power losses, and efficiency.
+- Identify the maximum output power and stall conditions.
+- Compare simulation results with theoretical calculations.
+- Visualize DC motor performance characteristics through graphical representations.
+
+This project provides an educational environment that connects theoretical engineering knowledge with numerical simulation without requiring physical laboratory equipment.
