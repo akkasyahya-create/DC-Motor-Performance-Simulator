@@ -1,0 +1,186 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0f172a;
+    color: #e2e8f0;
+}
+
+/* Header */
+
+header {
+    background: linear-gradient(135deg, #172554, #1e3a8a);
+    text-align: center;
+    padding: 35px 20px;
+    border-bottom: 3px solid #3b82f6;
+}
+
+header h1 {
+    margin: 0 0 15px;
+    font-size: 36px;
+    color: #ffffff;
+}
+
+header p {
+    margin: 8px 0;
+    color: #bfdbfe;
+}
+
+/* Main Layout */
+
+main {
+    max-width: 1250px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* Panels */
+
+.panel {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.panel h2 {
+    color: #60a5fa;
+    margin-top: 0;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #334155;
+}
+
+/* Motor Parameters */
+
+label {
+    display: block;
+    margin-top: 18px;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background-color: #0f172a;
+    color: #ffffff;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #60a5fa;
+    box-shadow: 0 0 5px #3b82f6;
+}
+
+/* Simulation Button */
+
+button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 15px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+#status {
+    color: #fbbf24;
+    line-height: 1.5;
+}
+
+/* Simulation Results */
+
+.results {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.results p {
+    background-color: #0f172a;
+    border: 1px solid #334155;
+    border-left: 4px solid #3b82f6;
+    padding: 20px;
+    margin: 0;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.results span {
+    color: #38bdf8;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Performance Charts */
+
+.charts {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: 280px;
+    background-color: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 8px;
+}
+
+/* Theoretical Background */
+
+.panel p {
+    line-height: 1.7;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #020617;
+    color: #94a3b8;
+    border-top: 1px solid #334155;
+}
+
+/* Mobile Compatibility */
+
+@media (max-width: 768px) {
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    .results {
+        grid-template-columns: 1fr;
+    }
+
+    .charts {
+        grid-template-columns: 1fr;
+    }
+
+    .panel {
+        padding: 15px;
+    }
+}
