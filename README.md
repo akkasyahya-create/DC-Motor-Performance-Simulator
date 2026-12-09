@@ -6,6 +6,16 @@
 Mugla Sitki Kocman University
 Department of Electrical and Electronics Engineering
 
+
+## Live Demo
+
+Try the interactive DC Motor Performance Simulator directly in your browser:
+
+[Launch DC Motor Performance Simulator](https://akkasyahya-create.github.io/DC-Motor-Performance-Simulator/)
+
+No installation required.
+
+
 ## Project Description
 
 The DC Motor Performance Simulator is a web-based
